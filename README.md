@@ -60,7 +60,7 @@ The same runs on other grids (gCO2e per training run):
 
 - One GPU type (T4), one small dataset and one architecture family. Mixed precision gains depend on tensor cores and will be much smaller on hardware without them.
 - 3–6 seeds per configuration. Accuracy is a single final evaluation on 5,000 images (about ±0.9 points sampling error on its own).
-- Only GPU energy is metered; it is about 83% of the measured total. CPU power is a CodeCarbon estimate (the Colab VM exposes no RAPL counters) and RAM is a fixed estimate.
+- Only GPU energy is metered; it is about 83% of the measured energy after epoch 1. CPU power is a CodeCarbon estimate (the Colab VM exposes no RAPL counters) and RAM is a fixed estimate.
 - The per-epoch figures exclude epoch-1 overhead entirely, which every real run pays in part. They flatter the fast configurations; the whole-run column is the conservative comparison.
 - Mixed precision with "restore best epoch" on the large model was not tested, so D and F are not fully like-for-like.
 - One F run (seed 3) ran noticeably slower, most likely due to a slowdown on the Colab machine. It is included in the table, and excluding it moves F's saving from 69% to 70%.
