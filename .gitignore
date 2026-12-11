@@ -1,0 +1,21 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets: never commit
+credentials.json
+.env
+.env.*
+*.pem
+.codecarbon.config
+
+# codecarbon local output (contains machine details and latitude/longitude)
+emissions*.csv
+
+# macOS
+.DS_Store
